@@ -4,17 +4,17 @@
   "private": true,
   "homepage": "https://lalitmee.github.io/github-search",
   "dependencies": {
-    "axios": "^0.19.0",
+    "axios": "^1.22.0",
     "prop-types": "^15.7.2",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
     "react-redux": "^7.1.0",
     "react-router-dom": "^5.0.1",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.1",
     "redux": "^4.0.4",
     "redux-devtools-extension": "^2.13.8",
     "redux-thunk": "^2.3.0",
-    "semantic-ui-css": "^2.4.1",
+    "semantic-ui-css": "^2.5.0",
     "semantic-ui-react": "^0.87.3"
   },
   "scripts": {
@@ -37,6 +37,9 @@
     "eslint-plugin-react": "^7.14.2",
     "gh-pages": "^2.0.1",
     "prettier": "^1.18.2"
+  },
+  "resolutions": {
+    "eslint/cross-spawn": "6.0.10"
   },
   "browserslist": [
     ">0.2%",
